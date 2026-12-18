@@ -88,4 +88,4 @@ O foco do projeto está em organizar o conteúdo e apresentar os recursos de rev
 
 **Desenvolvido por Luiz Felippe Fuly Netto da Silva.**
 
-Contato: [lfelippenetto@gmail.com](mailto:lfelippenetto@gmail.com) · [GitHub](https://github.com/LLLuizin)
+Contato: [lfelippenetto@gmail.com](mailto:lfelippenetto@gmail.com) · [GitHub](https://github.com/FulyLuizin)
