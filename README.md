@@ -65,8 +65,8 @@ A ideia é que o estudante consiga encontrar um assunto, entender sua importânc
 ### Passo a passo
 
 ~~~bash
-git clone https://github.com/LLLuizin/A-verdadeira-biologia-para-o-enem.git
-cd A-verdadeira-biologia-para-o-enem
+git clone https://github.com/FulyLuizin/Biologia-ENEM.git
+cd Biologia-ENEM
 npm install
 npm run dev
 ~~~
