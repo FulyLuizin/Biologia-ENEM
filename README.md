@@ -9,6 +9,9 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 
+
+[**Acessar o site**](https://biologia-enem-byfulyluiz.vercel.app)
+
 </div>
 
 ![Página inicial de Biologia para o ENEM](./portfolio-preview.png)
